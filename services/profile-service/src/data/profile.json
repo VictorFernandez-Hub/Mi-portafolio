@@ -1,0 +1,124 @@
+{
+  "about": {
+    "name": "Víctor Manuel Fernández Alva",
+    "shortName": "Víctor Fernández",
+    "title": "Desarrollador de Software Full Stack",
+    "tagline": "Python, React y SQL | Soporte TI",
+    "location": "Trujillo, Perú",
+    "photo": "/foto-perfil.jpg",
+    "cv": {
+      "file": "/CV_Victor_Fernandez.docx",
+      "format": "Word (.docx)",
+      "size": "2 MB",
+      "updated": "Diciembre 2026"
+    },
+    "email": "manuel1508vc@gmail.com",
+    "phone": "948 167 869",
+    "summary": "Técnico en Computación e Informática y estudiante del décimo ciclo de Ingeniería de Sistemas e Informática (UTP). Experiencia práctica en desarrollo Full Stack, APIs REST, bases de datos y soporte TI. Certificado en Python y desarrollo web, con conocimientos de arquitectura y seguridad de aplicaciones. Orientado a soluciones funcionales y mejora continua.",
+    "softSkills": ["Trabajo en equipo", "Liderazgo", "Organización", "Adaptabilidad", "Resolución de problemas"],
+    "socials": {
+      "github": "",
+      "linkedin": ""
+    }
+  },
+  "experience": [
+    {
+      "id": "ferreteria",
+      "role": "Desarrollador de software",
+      "company": "Proyecto de ferretería",
+      "period": "En curso",
+      "stack": ["Java", "Spring Boot", "Angular", "Git", "GitHub"],
+      "points": [
+        "Desarrollo de sistema web para compras, inventario y Kardex."
+      ]
+    },
+    {
+      "id": "courier",
+      "role": "Desarrollador Full Stack",
+      "company": "Courier Express (proyecto propio)",
+      "period": "2026",
+      "stack": ["Python", "Flask", "React", "MySQL", "JWT"],
+      "points": [
+        "Desarrollé una plataforma web de gestión y seguimiento de envíos, desde el registro hasta la entrega.",
+        "Diseñé una base de datos MySQL de 11 tablas (usuarios, pedidos, rutas, pagos y auditoría), con Flask-Migrate y Alembic.",
+        "Implementé autenticación JWT, permisos por rol y transiciones de estados para la trazabilidad de pedidos.",
+        "Desarrollé un panel administrativo y vista móvil para repartidores, con gestión de rutas, pagos y reportes."
+      ]
+    },
+    {
+      "id": "freelance",
+      "role": "Desarrollador Web",
+      "company": "Freelance",
+      "period": "2025",
+      "stack": ["HTML", "CSS", "JavaScript", "React", "Java", "Node.js"],
+      "points": [
+        "Desarrollé aplicaciones CRUD con backend Java y Node.js, integradas con bases SQL y MongoDB.",
+        "Implementé APIs REST, validación de formularios, autenticación básica y control de versiones con Git."
+      ]
+    },
+    {
+      "id": "soporte",
+      "role": "Técnico de Soporte TI",
+      "company": "Servicio independiente",
+      "period": "2025",
+      "stack": ["Soporte presencial", "Soporte remoto", "Redes"],
+      "points": [
+        "Instalé y configuré Windows y aplicaciones, brindando asistencia técnica a usuarios.",
+        "Diagnostiqué incidencias de hardware y software; realicé mantenimiento preventivo y correctivo.",
+        "Configuré redes locales básicas, verifiqué conectividad y gestioné respaldos."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Universidad Tecnológica del Perú (UTP)",
+      "degree": "Ingeniería de Sistemas e Informática",
+      "period": "Décimo ciclo, en curso"
+    },
+    {
+      "institution": "CETPRO Harvard · Trujillo",
+      "degree": "Técnico en Computación e Informática",
+      "period": "2009 · 1,000 horas académicas"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Desarrollo Web Full Stack",
+      "issuer": "CodiGo – Tecsup",
+      "hours": 258,
+      "date": "Abril 2024"
+    },
+    {
+      "name": "Programación Básica con Python",
+      "issuer": "Tecsup",
+      "hours": 24,
+      "date": "Abril 2023"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Desarrollo web",
+      "items": ["Python (Flask)", "Java (Spring Boot)", "Node.js", "Angular", "React", "JavaScript", "HTML5", "CSS3"]
+    },
+    {
+      "category": "Bases de datos",
+      "items": ["MySQL", "SQL Server", "PostgreSQL", "MongoDB"]
+    },
+    {
+      "category": "Arquitectura e integración",
+      "items": ["SOA", "Microservicios", "API Gateway", "APIs REST", "SOAP", "TOGAF ADM"]
+    },
+    {
+      "category": "Seguridad",
+      "items": ["JWT", "Control de acceso por roles", "Buenas prácticas OWASP"]
+    },
+    {
+      "category": "Soporte TI",
+      "items": ["Instalación y configuración", "Mantenimiento de equipos", "Diagnóstico de incidencias", "Soporte a usuarios"]
+    },
+    {
+      "category": "Herramientas",
+      "items": ["Git", "GitHub", "VS Code", "MySQL Workbench", "NetBeans", "Apache"]
+    }
+  ]
+}

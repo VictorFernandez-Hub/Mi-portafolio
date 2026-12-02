@@ -1,0 +1,73 @@
+# Despliegue en Render (Blueprint)
+# Si Render asigna una URL distinta a algún servicio, actualizar las
+# variables *_SERVICE_URL, CORS_ORIGINS y VITE_API_URL en el dashboard.
+
+services:
+  # ---------- Microservicios ----------
+  - type: web
+    name: vf-profile-service
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start -w services/profile-service
+    healthCheckPath: /health
+    envVars:
+      - key: PROFILE_PORT
+        value: 10000
+
+  - type: web
+    name: vf-projects-service
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start -w services/projects-service
+    healthCheckPath: /health
+    envVars:
+      - key: PROJECTS_PORT
+        value: 10000
+
+  - type: web
+    name: vf-contact-service
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start -w services/contact-service
+    healthCheckPath: /health
+    envVars:
+      - key: CONTACT_PORT
+        value: 10000
+      - key: ADMIN_KEY
+        generateValue: true
+
+  # ---------- API Gateway ----------
+  - type: web
+    name: vf-portafolio-gateway
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start -w gateway
+    envVars:
+      - key: GATEWAY_PORT
+        value: 10000
+      - key: PROFILE_SERVICE_URL
+        value: https://vf-profile-service.onrender.com
+      - key: PROJECTS_SERVICE_URL
+        value: https://vf-projects-service.onrender.com
+      - key: CONTACT_SERVICE_URL
+        value: https://vf-contact-service.onrender.com
+      - key: CORS_ORIGINS
+        value: https://vf-portafolio.onrender.com
+
+  # ---------- Frontend (sitio estático) ----------
+  - type: web
+    name: vf-portafolio
+    runtime: static
+    buildCommand: npm install && npm run build -w frontend
+    staticPublishPath: frontend/dist
+    envVars:
+      - key: VITE_API_URL
+        value: https://vf-portafolio-gateway.onrender.com/api
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

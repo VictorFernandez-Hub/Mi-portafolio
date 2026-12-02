@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env
+*.log
+services/contact-service/data/messages.json

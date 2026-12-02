@@ -1,0 +1,67 @@
+[
+  {
+    "id": "courier-express",
+    "title": "Courier Express",
+    "year": "2026",
+    "status": "Terminado",
+    "featured": true,
+    "summary": "Plataforma web para la gestión y seguimiento de envíos, desde el registro del pedido hasta la entrega.",
+    "highlights": [
+      "Base de datos MySQL de 11 tablas con migraciones (Flask-Migrate / Alembic)",
+      "Autenticación JWT y permisos por rol",
+      "Flujo de estados para la trazabilidad de cada pedido",
+      "Panel administrativo y vista móvil para repartidores"
+    ],
+    "stack": ["Python", "Flask", "React", "MySQL", "JWT"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "id": "ferreteria",
+    "title": "Sistema para ferretería",
+    "year": "2026",
+    "status": "En desarrollo",
+    "featured": true,
+    "summary": "Sistema web para el control de compras, inventario y Kardex de una ferretería.",
+    "highlights": [
+      "Módulo de compras y proveedores",
+      "Control de inventario y Kardex por producto",
+      "Backend con Spring Boot y frontend en Angular"
+    ],
+    "stack": ["Java", "Spring Boot", "Angular", "Git"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "id": "portafolio",
+    "title": "Este portafolio",
+    "year": "2026",
+    "status": "Terminado",
+    "featured": false,
+    "summary": "Portafolio construido con React y una arquitectura de microservicios en Node.js detrás de un API Gateway.",
+    "highlights": [
+      "3 microservicios independientes (perfil, proyectos, contacto)",
+      "API Gateway con proxy, rate limiting y cabeceras de seguridad",
+      "Listo para levantarse con Docker Compose"
+    ],
+    "stack": ["React", "Vite", "Node.js", "Express", "Docker"],
+    "repo": "",
+    "demo": ""
+  },
+  {
+    "id": "crud-freelance",
+    "title": "Aplicaciones CRUD (freelance)",
+    "year": "2025",
+    "status": "Entregado",
+    "featured": false,
+    "summary": "Aplicaciones de gestión para clientes con APIs REST y bases de datos SQL y MongoDB.",
+    "highlights": [
+      "APIs REST en Java y Node.js",
+      "Validación de formularios y autenticación básica",
+      "Control de versiones con Git"
+    ],
+    "stack": ["JavaScript", "React", "Java", "Node.js", "MongoDB"],
+    "repo": "",
+    "demo": ""
+  }
+]

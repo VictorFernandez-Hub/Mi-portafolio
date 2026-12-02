@@ -1,0 +1,22 @@
+{
+  "name": "portafolio-victor-fernandez",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portafolio profesional de Víctor Manuel Fernández Alva - React + microservicios Node.js",
+  "author": "Víctor Manuel Fernández Alva",
+  "workspaces": [
+    "services/profile-service",
+    "services/projects-service",
+    "services/contact-service",
+    "gateway",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n profile,projects,contact,gateway,web -c blue,magenta,yellow,cyan,green \"npm run dev -w services/profile-service\" \"npm run dev -w services/projects-service\" \"npm run dev -w services/contact-service\" \"npm run dev -w gateway\" \"npm run dev -w frontend\"",
+    "dev:api": "concurrently -k -n profile,projects,contact,gateway \"npm run dev -w services/profile-service\" \"npm run dev -w services/projects-service\" \"npm run dev -w services/contact-service\" \"npm run dev -w gateway\"",
+    "build": "npm run build -w frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
