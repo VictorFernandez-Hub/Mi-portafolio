@@ -511,6 +511,11 @@ ol {
   font-size: 1.15rem;
   word-break: break-word;
 }
+.resume__actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
 .resume__text {
   color: #c3c8d2;
   margin-top: 0.4rem;
@@ -636,9 +641,11 @@ a.contact__card:hover {
     grid-template-columns: auto 1fr;
     padding: 1.5rem;
   }
-  .resume__btn {
+  .resume__actions {
     grid-column: 1 / -1;
-    justify-self: stretch;
+  }
+  .resume__actions .btn {
+    flex: 1;
   }
   .hero__photo {
     order: -1;

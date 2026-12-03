@@ -7,9 +7,9 @@
     "location": "Trujillo, Perú",
     "photo": "/foto-perfil.jpg",
     "cv": {
-      "file": "/CV_Victor_Fernandez.docx",
-      "format": "Word (.docx)",
-      "size": "2 MB",
+      "file": "/CV_Victor_Fernandez.pdf",
+      "format": "PDF",
+      "size": "620 KB",
       "updated": "Diciembre 2026"
     },
     "email": "manuel1508vc@gmail.com",
